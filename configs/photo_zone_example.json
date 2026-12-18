@@ -1,0 +1,24 @@
+{
+  "imagePath": "demo_photo.jpg",
+  "imageWidth": 4096,
+  "imageHeight": 3072,
+  "shapes": [
+    {
+      "label": "parking_allowed",
+      "shape_type": "polygon",
+      "points": [
+        [0, 1849],
+        [1038, 1860],
+        [1991, 1872],
+        [3129, 1906],
+        [4093, 1931],
+        [4093, 2364],
+        [3214, 2347],
+        [2133, 2327],
+        [1138, 2330],
+        [0, 2364]
+      ],
+      "description": "Calibrated paved parking strip polygon for fixed-camera still photo evaluation."
+    }
+  ]
+}

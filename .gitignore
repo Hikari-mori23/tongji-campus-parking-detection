@@ -1,0 +1,34 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights (official weights auto-download; host fine-tuned weights on GitHub Releases)
+model_weights/*.pt
+model_weights/*.pth
+model_weights/*.onnx
+model_weights/*.engine
+*.pt
+
+# Generated outputs & raw datasets / videos
+outputs/
+runs/
+data/
+datasets/
+*.mp4
+*.avi
+*.mov
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
