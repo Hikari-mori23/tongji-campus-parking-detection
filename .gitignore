@@ -24,6 +24,7 @@ runs/
 data/
 datasets/
 *.mp4
+!docs/showcase/*.mp4
 *.avi
 *.mov
 

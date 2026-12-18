@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>同济大学校园自行车与电动车违停智能识别系统 · 在线演示</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #F1F5F9;
+    color: #0F172A;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero {
+    background: linear-gradient(135deg, #073B6F 0%, #0A539C 65%, #0D66BA 100%);
+    color: #FFFFFF;
+    padding: 34px 18px 28px;
+    text-align: center;
+  }
+  .hero h1 { font-size: 23px; font-weight: 800; }
+  .hero p { font-size: 13.5px; color: #DBEAFE; margin-top: 8px; }
+  .cards {
+    max-width: 820px;
+    width: 100%;
+    margin: 24px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    text-decoration: none;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 20px 18px;
+    color: #0F172A;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    transition: transform 0.15s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: #0A4C8A; }
+  .icon { font-size: 28px; margin-bottom: 8px; }
+  .card h2 { font-size: 16px; font-weight: 800; color: #0A4C8A; margin-bottom: 6px; }
+  .card p { font-size: 13px; color: #475569; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <h1>同济大学校园自行车与电动车违停智能识别系统</h1>
+    <p>YOLO26m 检测 · YOLO26m-seg 近线 30% 低位轮带接地点测距 · 视频时序追踪</p>
+  </header>
+  <main class="cards">
+    <a class="card" href="gallery.html">
+      <div class="icon">📷</div>
+      <h2>识别结果图集（5 张）</h2>
+      <p>查看跨时段双机位实拍的 5 张识别标注结果，支持点击高清放大查看车轮接地点。</p>
+    </a>
+    <a class="card" href="video.html">
+      <div class="icon">🎬</div>
+      <h2>实拍视频识别演示</h2>
+      <p>在线播放 718 帧实拍视频追踪识别效果，直观感受遮挡记忆与过路车过滤。</p>
+    </a>
+    <a class="card" href="https://github.com/Hikari-mori23/tongji-campus-parking-detection">
+      <div class="icon">💻</div>
+      <h2>GitHub 开源代码仓库</h2>
+      <p>浏览完整源码、配置示例、性能评测脚本与使用文档。</p>
+    </a>
+  </main>
+</body>
+</html>

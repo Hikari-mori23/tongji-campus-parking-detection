@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>实拍视频识别演示 · 同济大学校园非机动车违停智能识别系统</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #0B1528;
+    color: #F8FAFC;
+    line-height: 1.55;
+    padding-bottom: 40px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #073B6F 0%, #0A539C 65%, #0D66BA 100%);
+    padding: 20px 16px 16px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+  }
+  .inner { max-width: 920px; margin: 0 auto; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.34);
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-bottom: 7px;
+  }
+  h1 { font-size: 20px; font-weight: 800; }
+  .sub { font-size: 13px; color: #DBEAFE; margin-top: 4px; }
+  .nav-bar {
+    max-width: 920px;
+    margin: 14px auto 0;
+    padding: 0 14px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    color: #E2E8F0;
+    border: 1px solid rgba(148,163,184,0.3);
+  }
+  .nav-btn.active { background: #0284C7; color: #FFFFFF; border-color: #38BDF8; }
+  .stage {
+    max-width: 920px;
+    margin: 16px auto 0;
+    padding: 0 14px;
+  }
+  .video-card {
+    background: #10203C;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  }
+  video {
+    width: 100%;
+    display: block;
+    background: #000000;
+    max-height: 72vh;
+  }
+  .vid-bar {
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: 1px solid rgba(148,163,184,0.16);
+  }
+  .vid-meta { font-size: 12.5px; color: #BAE6FD; font-weight: 700; }
+  .dl-btn {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: #16A34A;
+    padding: 5px 12px;
+    border-radius: 6px;
+  }
+  .chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .chip {
+    background: #10203C;
+    border: 1px solid rgba(148,163,184,0.22);
+    border-radius: 10px;
+    padding: 11px 13px;
+  }
+  .chip strong {
+    display: block;
+    font-size: 13.5px;
+    color: #38BDF8;
+    margin-bottom: 3px;
+  }
+  .chip p { font-size: 12.5px; color: #CBD5E1; }
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: #94A3B8;
+    margin-top: 24px;
+    padding: 0 16px;
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="inner">
+      <div class="tag">TONGJI UNIVERSITY · VIDEO TRACKING DEMO</div>
+      <h1>固定机位校园视频违停实时识别演示</h1>
+      <div class="sub">718 帧实拍视频（24s · 30fps） · RTX 5090 端到端 16.9s 完成（42.6 FPS / 1.42× 超实时）</div>
+    </div>
+  </header>
+
+  <nav class="nav-bar">
+    <a class="nav-btn" href="gallery.html">📷 识别图集（5张）</a>
+    <a class="nav-btn active" href="video.html">🎬 实拍视频识别演示</a>
+    <a class="nav-btn" href="https://github.com/Hikari-mori23/tongji-campus-parking-detection" target="_blank">💻 GitHub 源码仓库</a>
+  </nav>
+
+  <main class="stage">
+    <div class="video-card">
+      <video controls playsinline webkit-playsinline preload="metadata" poster="images/video_preview.jpg">
+        <source src="showcase/parking_detection_web.mp4" type="video/mp4" />
+        当前浏览器不支持 HTML5 视频播放，请点击右侧下载查看。
+      </video>
+      <div class="vid-bar">
+        <span class="vid-meta">标注说明：红框 = 违停 · 绿框 = 合规停放 · 黄框 = 路过／待复核</span>
+        <a class="dl-btn" href="showcase/parking_detection_web.mp4" download="tongji_parking_detection.mp4">下载原视频 MP4</a>
+      </div>
+    </div>
+
+    <div class="chips">
+      <div class="chip">
+        <strong>01 · 抽帧追踪与 3.5s 遮挡记忆</strong>
+        <p>每 3 帧检测并以匈牙利算法关联车辆 ID；已静止车辆保留 3.5s 丢失记忆，避免行人或骑行者经过发生断轨。</p>
+      </div>
+      <div class="chip">
+        <strong>02 · 2.5s 静止窗口分辨经过车辆</strong>
+        <p>在区外 ≠ 违停。车辆须连续停稳满 2.5s 且位置抖动小于容差才确认停放，行驶中车辆自动标为「路过／移动」。</p>
+      </div>
+      <div class="chip">
+        <strong>03 · 1.65s 多帧加权防闪烁</strong>
+        <p>汇总近 1.65s 有效帧投票（近线分割权重 1.35、中点权重 1.0），一致率 ≥ 82% 才确定最终红/绿状态。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>同济大学校园自行车与电动车违停智能识别系统 · 手机扫码可直接在线播放</footer>
+</body>
+</html>
