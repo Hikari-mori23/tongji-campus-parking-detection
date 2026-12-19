@@ -1,52 +1,42 @@
 [
   {
     "file": "photo_1.jpg",
-    "title": "场景 01 · 学苑食堂东南侧（机位 A · 傍晚弱光）",
-    "inside": 5,
+    "title": "场景 01 · 学苑食堂东南侧（机位 A · 傍晚清晰视野）",
+    "inside": 3,
     "outside": 1,
-    "review": 2,
-    "total": 8,
-    "near_seg": 4,
-    "size_kb": 252.0
+    "review": 1,
+    "size_kb": 351.9
   },
   {
     "file": "photo_2.jpg",
-    "title": "场景 02 · 学苑食堂东南侧（机位 A · 多车违停）",
-    "inside": 3,
-    "outside": 3,
+    "title": "场景 02 · 学苑食堂东南侧（机位 A · 弱光抗反光）",
+    "inside": 5,
+    "outside": 1,
     "review": 3,
-    "total": 9,
-    "near_seg": 2,
-    "size_kb": 358.8
+    "size_kb": 278.2
   },
   {
     "file": "photo_3.jpg",
-    "title": "场景 03 · 学苑食堂东南侧（机位 B · 午间强光）",
+    "title": "场景 03 · 学苑食堂东南侧（机位 B · 午间晴朗基准）",
     "inside": 6,
     "outside": 2,
     "review": 2,
-    "total": 10,
-    "near_seg": 5,
-    "size_kb": 485.0
-  },
-  {
-    "file": "photo_4.jpg",
-    "title": "场景 04 · 学苑食堂东南侧（机位 B · 密集停放）",
-    "inside": 6,
-    "outside": 2,
-    "review": 3,
-    "total": 11,
-    "near_seg": 6,
     "size_kb": 491.4
   },
   {
-    "file": "photo_5.jpg",
-    "title": "场景 05 · 学苑食堂东南侧（机位 B · 下午斜射光）",
+    "file": "photo_4.jpg",
+    "title": "场景 04 · 学苑食堂东南侧（机位 B · 行人遮挡干扰）",
     "inside": 6,
     "outside": 2,
     "review": 2,
-    "total": 10,
-    "near_seg": 6,
-    "size_kb": 486.4
+    "size_kb": 485.7
+  },
+  {
+    "file": "photo_5.jpg",
+    "title": "场景 05 · 学苑食堂东南侧（机位 B · 下午斜射树影）",
+    "inside": 6,
+    "outside": 2,
+    "review": 2,
+    "size_kb": 487.3
   }
 ]
